@@ -1,0 +1,103 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="ADA Multimedia" tvg-logo="https://jrlist70.pages.dev/list/2ada.png" group-title="Bolivia",ADA Multimedia
+https://live.enhdtv.com:8081/8214/index.m3u8
+#EXTINF:-1 tvg-id="Ágil Tv" tvg-logo="https://jrlist70.pages.dev/list/00gen.png" group-title="Bolivia",Ágil Tv
+https://live.enhdtv.com:8081/8218/index.m3u8
+#EXTINF:-1 tvg-id="Asi es mi P" tvg-logo="https://jrlist70.pages.dev/list/2aemp.png" group-title="Bolivia",Asi es mi pueblo
+https://59d39900ebfb8.streamlock.net/asiesmipueblo/asiesmipueblo/chunklist_w935676434.m3u8
+#EXTINF:-1 tvg-id="ATB" tvg-logo="https://jrlist70.pages.dev/list/2atb.png" group-title="Bolivia",Atb
+https://live.eu-north-1b.cf.dmcdn.net/sec2(kNEU2KDIw26xOcRO2gqF7wHGHRDU5SwkexeYi_KY3cS-v1ZNg6t-TenEHw6fiZfd6fJt7CXPjSB1NcE4GnbdmGG1q5PqXwMkAwfMiPydUzQ1VhM6QkUeznD5wh60Z0Cr)/dm/3/x84eirw/s/live-480.m3u8
+#EXTINF:-1 tvg-id="Ayni Tv" tvg-logo="https://jrlist70.pages.dev/list/2ayni.png" group-title="Bolivia",Ayni Tv
+https://59d39900ebfb8.streamlock.net/Aynitv/Aynitv/chunklist_w2126334727.m3u8
+#EXTINF:-1 tvg-id="Amitel" tvg-logo="https://jrlist70.pages.dev/list/2amitel.png" group-title="Bolivia",Amitel
+https://stv2.boliviaplay.com.bo/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="Bolivision 1" tvg-logo="https://jrlist70.pages.dev/list/2bolivision.png" group-title="Bolivia",Bolivisión LPZ
+https://alba-bo-bolivision-bolivision.stream.mediatiquestream.com/index.m3u8
+#EXTINF:-1 tvg-id="Bolivisión 2" tvg-logo="https://jrlist70.pages.dev/list/2bolivision.png" group-title="Bolivia",Bolivisión SCZ
+https://d2qsan2ut81n2k.cloudfront.net/live/20446f64-67d8-4100-8c4b-20a759a8e919/medialist_15609871089997455276_hls.m3u8
+#EXTINF:-1 tvg-id="Cadena A" tvg-logo="https://jrlist70.pages.dev/list/2cadenaa.png" group-title="Bolivia",Cadena A
+https://5fe2654d6127d.streamlock.net/cadenaa/videocadenaa/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal 40" tvg-logo="https://jrlist70.pages.dev/list/00gen.png" group-title="Bolivia",Canal 40
+https://tv.zoymilton.com/Canal40/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="Ceacom Tv" tvg-logo="https://jrlist70.pages.dev/list/2ceacom.png" group-title="Bolivia",Ceacom
+https://eu1.servers10.com:8081/ceacom/index.m3u8
+#EXTINF:-1 tvg-id="CN3 Tv" tvg-logo="https://jrlist70.pages.dev/list/2cn3.png" group-title="Bolivia",CN3 Tv
+https://srt.tvdatta.com/cn3/video1_stream.m3u8
+#EXTINF:-1 tvg-id="Coral Tv" tvg-logo="https://jrlist70.pages.dev/list/2coral.png" group-title="Bolivia",Coral Tv
+https://tv.mediacp.eu:8081/coraltv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="CTV" tvg-logo="https://jrlist70.pages.dev/list/2ctv.png" group-title="Bolivia",CTV
+https://streaming.ctvbolivia.com/hlsweb/ctv.m3u8
+#EXTINF:-1 tvg-id="D Moda Tv" tvg-logo="https://jrlist70.pages.dev/list/2dmoda.png" group-title="Bolivia",D Moda Tv
+https://master.tucableip.com/dmoda/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="F10" tvg-logo="https://jrlist70.pages.dev/list/2f10.png" group-title="Bolivia",F10
+https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
+#EXTINF:-1 tvg-id="FTV" tvg-logo="https://jrlist70.pages.dev/list/2ftv.png" group-title="Bolivia",FTV
+https://master.tucableip.com/ftvhd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="Gogo Play" tvg-logo="https://jrlist70.pages.dev/list/2gogoplay.png" group-title="Bolivia",Gogo Play
+https://live20.bozztv.com/akamaissh101/ssh101/gogoplay/chunks.m3u8
+#EXTINF:-1 tvg-id="Gigavisión" tvg-logo="https://jrlist70.pages.dev/list/2gigavision.png" group-title="Bolivia",Gigavision
+https://tv2.bitstreaming.net:3576/live/gigavisionlplive.m3u8
+#EXTINF:-1 tvg-id="Imperial Tv" tvg-logo="https://jrlist70.pages.dev/list/2imperial.png" group-title="Bolivia",Imperial Tv
+https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8
+#EXTINF:-1 tvg-id="MIX Tv" tvg-logo="https://jrlist70.pages.dev/list/2mix.png" group-title="Bolivia",MIX Tv
+https://giatv.bozztv.com/giatv/giatv-neogogoplaymix/neogogoplaymix/chunks.m3u8
+#EXTINF:-1 tvg-id="MV Tv" tvg-logo="https://jrlist70.pages.dev/list/2mvtv.png" group-title="Bolivia",MV Tv
+https://live.enhdtv.com:8081/8216/index.m3u8
+#EXTINF:-1 tvg-id="PTV" tvg-logo="https://jrlist70.pages.dev/list/2ptv.png" group-title="Bolivia",PTV
+https://giatv.bozztv.com/giatv/giatv-PTVonLINE/PTVonLINE/playlist.m3u8
+#EXTINF:-1 tvg-id="Palenque TV" tvg-logo="https://jrlist70.pages.dev/list/2palenque.png" group-title="Bolivia",Palenque TV
+https://tv.bitstreaming.net:3234/live/palenquetvlive.m3u8
+#EXTINF:-1 tvg-id="POB TV" tvg-logo="https://jrlist70.pages.dev/list/2pob.png" group-title="Bolivia",POB TV
+https://live.enhdtv.com:8081/8062/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Punto Tv" tvg-logo="https://jrlist70.pages.dev/list/2punto.png" group-title="Bolivia",Punto Tv
+https://live20.bozztv.com/akamaissh101/ssh101/tv2024/chunks.m3u8
+#EXTINF:-1 tvg-id="RA Tv" tvg-logo="https://jrlist70.pages.dev/list/2ratv.png" group-title="Bolivia",RA Tv
+https://live20.bozztv.com/akamaissh101/ssh101/ratvbol/chunks.m3u8
+#EXTINF:-1 tvg-id="Red CCTV" tvg-logo="https://jrlist70.pages.dev/list/2cctv.png" group-title="Bolivia",Red CCTV
+https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
+#EXTINF:-1 tvg-id="Red Siglo XXI" tvg-logo="https://jrlist70.pages.dev/list/2sigloxxi.png" group-title="Bolivia",Red Siglo XXI
+https://59d39900ebfb8.streamlock.net/sigloxxi/sigloxxi/chunklist_w1555933090.m3u8
+#EXTINF:-1 tvg-id="Radio Centro" tvg-logo="https://jrlist70.pages.dev/list/00gen.png" group-title="Bolivia",Radio Centro
+https://streamlov.alsolnet.com/grupocentrobo/live/chunklist_w1419270981.m3u8
+#EXTINF:-1 tvg-id="RUSA LP" tvg-logo="https://jrlist70.pages.dev/list/2umsarusa.png" group-title="Bolivia",RUSA UMSA
+https://live.enhdtv.com:8081/8054/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="RTP" tvg-logo="https://jrlist70.pages.dev/list/2rtp.png" group-title="Bolivia",RTP
+https://rtp.noxun.net/hls720/stream3.m3u8
+#EXTINF:-1 tvg-id="Streaming Unifranz" tvg-logo="https://jrlist70.pages.dev/list/2unifranz.png" group-title="Bolivia",Streaming Unifranz
+https://live.enhdtv.com:8081/8192/index.m3u8
+#EXTINF:-1 tvg-id="TDT Multimedia" tvg-logo="https://jrlist70.pages.dev/list/2tdt.png" group-title="Bolivia",TDT Multimedia
+https://video01.kshost.com.br:4443/juan6318/juan6318/chunklist_w1257076553.m3u8
+#EXTINF:-1 tvg-id="Tele 6" tvg-logo="https://jrlist70.pages.dev/list/2tele6.png" group-title="Bolivia",Tele 6
+https://59d39900ebfb8.streamlock.net/tele6/tele6/chunklist_w873332130.m3u8
+#EXTINF:-1 tvg-id="Tele Estrella" tvg-logo="https://jrlist70.pages.dev/list/2tlestrella.png" group-title="Bolivia",Tele Estrella
+https://59d39900ebfb8.streamlock.net/teleestrella/teleestrella/chunklist_w680639678.m3u8
+#EXTINF:-1 tvg-id="Tele Fe HD" tvg-logo="https://jrlist70.pages.dev/list/2telefe.png" group-title="Bolivia",Tele Fe HD
+https://59d39900ebfb8.streamlock.net/telefehd/telefehd/chunklist_w302675811.m3u8
+#EXTINF:-1 tvg-id="Transmedia" tvg-logo="https://jrlist70.pages.dev/list/2transmedia.png" group-title="Bolivia",Transmedia
+https://live.enhdtv.com:19360/8064/8064.m3u8
+#EXTINF:-1 tvg-id="Tv Latina" tvg-logo="https://jrlist70.pages.dev/list/2tvlatina.png" group-title="Bolivia",Tv Latina
+https://castv10.plugstreaming.com:19360/redtv/1080p.m3u8
+#EXTINF:-1 tvg-id="TV Shop" tvg-logo="https://jrlist70.pages.dev/list/2tvshop.png" group-title="Bolivia",Tv Shop
+https://master.tucableip.com/redtvshop/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="TV Off" tvg-logo="https://jrlist70.pages.dev/list/2tvoff.png" group-title="Bolivia",Tv Off
+https://s4.tvdatta.com:3449/live/tvofflive.m3u8
+#EXTINF:-1 tvg-id="TVT" tvg-logo="https://jrlist70.pages.dev/list/00gen.png" group-title="Bolivia",TVT
+https://ares.disfrutaenlared.com:1936/tvt/tvt/chunklist_w1086021421.m3u8
+#EXTINF:-1 tvg-id="TVU UMSA LP" tvg-logo="https://jrlist70.pages.dev/list/2umsatvu.png" group-title="Bolivia",TVU UMSA LP
+https://live.enhdtv.com:8081/8190/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Univalle" tvg-logo="https://jrlist70.pages.dev/list/00gen.png" group-title="Bolivia",Unica Tv
+https://59d39900ebfb8.streamlock.net/unicatv/unicatv/chunklist_w805660164.m3u8
+#EXTINF:-1 tvg-id="Univalle" tvg-logo="https://jrlist70.pages.dev/list/2univalle.png" group-title="Bolivia",Univalle
+https://master.tucableip.com/univalletv/playlist.m3u8
+#EXTINF:-1 tvg-id="Upea Tv" tvg-logo="https://jrlist70.pages.dev/list/2upea.png" group-title="Bolivia",Upea Tv
+https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8
+#EXTINF:-1 tvg-id="VOS Tv" tvg-logo="https://jrlist70.pages.dev/list/vostv.png" group-title="Bolivia",Vos Tv
+https://59d39900ebfb8.streamlock.net/vostv/vostv/chunklist_w1314689071.m3u8
+#EXTINF:-1 tvg-id="Wise Tv" tvg-logo="https://jrlist70.pages.dev/list/00gen.png" group-title="Bolivia",Wise Tv
+https://edge.enhdtv.com/8150/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="Xto Tv" tvg-logo="https://jrlist70.pages.dev/list/2xto.png" group-title="Bolivia",XtoTV
+http://190.104.15.135/0.ts
+#EXTINF:-1 tvg-id="Zoy Bolivia" tvg-logo="https://jrlist70.pages.dev/list/00gen.png" group-title="Bolivia",Zoy Bolivia
+https://tv.zoymilton.com/ZoyPlus/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="Zoy Turcas" tvg-logo="https://jrlist70.pages.dev/list/00gen.png" group-title="Bolivia",Zoy Turcas
+https://tv.zoymilton.com/ZoyTurcas/tracks-v1a1/mono.ts.m3u8
